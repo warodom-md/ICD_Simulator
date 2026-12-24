@@ -1,8 +1,18 @@
 // Intercostal Drainage (ICD) Simulator — Clinical Data, Physics Presets, Troubleshooting & Bilingual Dictionary
 
-const APP_VERSION = 'v1.6.4';
+const APP_VERSION = 'v1.6.5';
 
 const CHANGELOG = [
+  {
+    version: 'v1.6.5',
+    date: '2026-12-24',
+    en: [
+      'The version number is now at the bottom of the page, as on the MED Library home page. Tap it to open this update log.',
+    ],
+    th: [
+      'เลขเวอร์ชันย้ายไปอยู่ด้านล่างของหน้า เหมือนหน้าแรกของ MED Library แตะเพื่อเปิดประวัติการอัปเดตนี้',
+    ],
+  },
   {
     version: 'v1.6.4',
     date: '2026-11-16',
